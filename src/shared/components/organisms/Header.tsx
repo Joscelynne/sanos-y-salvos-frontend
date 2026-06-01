@@ -1,6 +1,7 @@
 "use client";
 
 import React from 'react';
+import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Bell, User } from 'lucide-react';
 import { Logo } from '../atoms/Logo';
@@ -22,9 +23,11 @@ export const Header: React.FC = () => {
         </nav>
         
         <div className="flex items-center gap-4">
-          <Button variant="primary" className="hidden sm:inline-flex rounded-full px-6">
-            Reportar
-          </Button>
+          <Link href="/reportar">
+            <Button variant="primary" className="hidden sm:inline-flex rounded-full px-6">
+              Reportar
+            </Button>
+          </Link>
           
           <button className="p-2 text-foreground/80 hover:text-primary transition-colors cursor-pointer">
             <Bell size={24} />
